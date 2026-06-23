@@ -25,6 +25,7 @@ https://raw.githubusercontent.com/tatec22/assets/main/<projekt>/icon.png
 | Projekt        | Datei                     | URL                                                                       |
 |----------------|---------------------------|---------------------------------------------------------------------------|
 | CleverTanken   | `clevertanken/icon.png`   | <https://raw.githubusercontent.com/tatec22/assets/main/clevertanken/icon.png> |
+| ABK            | `abk/icon.png`            | <https://raw.githubusercontent.com/tatec22/assets/main/abk/icon.png>          |
 
 ## Neues Icon hinzufügen
 
