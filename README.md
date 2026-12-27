@@ -28,6 +28,7 @@ https://raw.githubusercontent.com/tatec22/assets/main/<projekt>/icon.png
 | ABK            | `abk/icon.png`            | <https://raw.githubusercontent.com/tatec22/assets/main/abk/icon.png>          |
 | Blitzer        | `blitzer/icon.png`        | <https://raw.githubusercontent.com/tatec22/assets/main/blitzer/icon.png>      |
 | Familienfinanzen | `familienfinanzen/icon.png` | <https://raw.githubusercontent.com/tatec22/assets/main/familienfinanzen/icon.png> |
+| MetaCrawler    | `metacrawler/icon.png`    | <https://raw.githubusercontent.com/tatec22/assets/main/metacrawler/icon.png>  |
 
 ## Neues Icon hinzufügen
 
